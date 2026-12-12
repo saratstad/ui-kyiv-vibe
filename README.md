@@ -1,6 +1,6 @@
 # ui-kyiv-vibe
 
-A Claude Code mod that puts an AI-generated image of a warm, sunset Kyiv courtyard behind the chat in the Claude desktop and mobile apps, in both light and dark mode.
+A Claude Code mod that brings the vibe of a 1990s Kyiv courtyard to the chat: an AI-generated image of a warm sunset over a courtyard between apartment blocks, set behind the conversation in the Claude desktop and mobile apps, in both light and dark mode.
 
 ![The original AI-generated image](assets/original-image.png)
 

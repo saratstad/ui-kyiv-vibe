@@ -1,5 +1,5 @@
 {
   "name": "ui-kyiv-vibe",
   "owner": { "name": "saratstad" },
-  "plugins": [{ "name": "ui-kyiv-vibe", "source": "./", "description": "AI-generated Kyiv courtyard image behind the chat, light and dark" }]
+  "plugins": [{ "name": "ui-kyiv-vibe", "source": "./", "description": "AI-generated 1990s Kyiv courtyard image behind the chat, light and dark" }]
 }
