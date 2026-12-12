@@ -59,3 +59,7 @@ The frosted-glass strength is in `hooks/register.tsx` (`glass: { blur: 10, opaci
 - `hooks/hooks.json`, `hooks/register.tsx`: sets the theme at session start and draws the backdrop
 - `hooks/scene.ts`: the generated vector scene
 - `assets/original-image.png`: the original AI-generated image (1672×941)
+
+## License
+
+MIT: free to use, change and copy, including the image in `assets/`. See [LICENSE](LICENSE).
